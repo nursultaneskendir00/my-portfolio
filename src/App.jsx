@@ -3,6 +3,7 @@ import About from "./About"
 import { Routes, Route, NavLink } from "react-router"
 import Projects from "./Projects"
 import NotFound from "./NotFound"
+import ProjectDetails from "./ProjectDetails"
 
 function App() {
     return (
@@ -17,6 +18,7 @@ function App() {
         <Route path="/about" element={<About/>}/>
         <Route path="/projects" element={<Projects />} />
         <Route path="*" element={<NotFound />} />
+        <Route path="/projects/:projectId" element={<ProjectDetails />} />
       </Routes>
       </>
      )
