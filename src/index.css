@@ -128,3 +128,9 @@ nav a.active {
   gap: 20px;
 flex-wrap: wrap;
 }
+
+.home-links {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
