@@ -22,6 +22,7 @@ function ProjectDetails() {
         return(
             <main>
                 <h1>Проект не найден</h1>
+                <p>Проект с кодом «{projectId}» не найден.</p>
                 <Link to="/projects">← Вернуться к проектам</Link>
                 </main>
         )
@@ -29,7 +30,6 @@ function ProjectDetails() {
   return (
     <main>
       <h1>{project.title}</h1>
-      <p>Код проекта: {projectId}</p>
       <p>{project.description}</p>
       <h2>Технологии</h2>
       <ul>
