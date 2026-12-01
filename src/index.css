@@ -146,6 +146,7 @@ flex-wrap: wrap;
   display: flex;
   gap: 20px;
   flex-wrap: wrap;
+  margin-top: 24px;
 }
 
 .project-card {
@@ -170,4 +171,23 @@ main > a:hover {
 
 main {
   padding: 0 20px;
+}
+
+.intro-label {
+  color: #e47767;
+  font-weight: bold;
+}
+
+.home-links .primary-link {
+  padding: 12px 18px;
+  border: 1px solid #e47767;
+  border-radius: 8px;
+  color: #f4eee3;
+  background-color: #793b33;
+  text-decoration: none;
+}
+
+.home-links .primary-link:hover {
+  color: #ffffff;
+  background-color: #a24e42;
 }
