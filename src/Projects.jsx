@@ -2,11 +2,13 @@ import { projects } from "./projects.js"
 import ProjectCard from "./ProjectCard.jsx"
 
 function Projects() {
+  const projectEntries = Object.entries(projects)
   return (
     <main>
       <h1>Мои проекты</h1>
-      <ProjectCard project={projects.tracker} projectId="tracker"/>
-      <ProjectCard project={projects.countries} projectId="countries"/>
+      {projectEntries.map(([projectId, project]) => (
+  <ProjectCard key={projectId} project={project} projectId={projectId} />
+))}
     </main>
   )
 }
