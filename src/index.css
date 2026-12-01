@@ -153,8 +153,14 @@ flex-wrap: wrap;
   padding: 20px;
   margin-bottom: 20px;
   border: 1px solid #61413b;
+  border-left: 4px solid #e47767;
   border-radius: 12px;
   background-color: #222428;
+  transition: background-color 0.2s;
+}
+
+.project-card:hover {
+  background-color: #2b2d31;
 }
 
 .project-links a,
