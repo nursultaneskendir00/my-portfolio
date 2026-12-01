@@ -52,6 +52,8 @@
 
 body {
   margin: 0;
+  background-color: #303236;
+  color: #d7d2c8;
 }
 
 #root {
@@ -70,7 +72,7 @@ h1,
 h2 {
   font-family: var(--heading);
   font-weight: 500;
-  color: var(--text-h);
+  color: #f4eee3;
 }
 
 h1 {
@@ -115,10 +117,21 @@ nav {
   gap: 20px;
   margin-bottom: 32px;
   flex-wrap: wrap;
+  padding: 20px;
+border-bottom: 1px solid #61413b;
+}
+
+nav a {
+  color: #d7d2c8;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #e47767;
 }
 
 nav a.active {
-  color: #2563eb;
+  color: #e47767;
   font-weight: bold;
   text-decoration: underline;
 }
@@ -138,6 +151,23 @@ flex-wrap: wrap;
 .project-card {
   padding: 20px;
   margin-bottom: 20px;
-  border: 1px solid #cbd5e1;
+  border: 1px solid #61413b;
   border-radius: 12px;
+  background-color: #222428;
+}
+
+.project-links a,
+.home-links a,
+main > a {
+  color: #e47767;
+}
+
+.project-links a:hover,
+.home-links a:hover,
+main > a:hover {
+  color: #ffb1a3;
+}
+
+main {
+  padding: 0 20px;
 }
