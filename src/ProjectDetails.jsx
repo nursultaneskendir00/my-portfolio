@@ -1,19 +1,5 @@
 import { Link, useParams } from "react-router"
-
-const projects= {
-    tracker: {
-        title: "Трекер задач",
-        description: "Приложение для создания и управления задачами. В нём можно отмечать выполненные задачи, искать, фильтровать и сортировать их, а также сохранять данные в браузере.",
-        technologies: ["React", "JavaScript", "CSS", "localStorage"],
-        url: "https://nursultaneskendir00.github.io/react-task-tracker/"
-     },
-     countries: {
-        title: "Каталог стран",
-        description: "Каталог загружает данные о странах из API. В нём можно искать страны и столицы, фильтровать по регионам, сортировать и добавлять страны в избранное. Избранное сохраняется в браузере.",
-        technologies: ["React", "JavaScript", "CSS", "API", "localStorage"],
-        url: "https://nursultaneskendir00.github.io/countries-catalog/"
-     }
-}
+import { projects } from "./projects"
 
 function ProjectDetails() {
     const {projectId} = useParams()
