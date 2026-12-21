@@ -6,6 +6,8 @@ function Projects() {
   return (
     <main>
       <h1>Мои проекты</h1>
+      <div className="project-count">
+      <p>Всего проектов: {projectEntries.length}.</p> </div>
       {projectEntries.map(([projectId, project]) => (
   <ProjectCard key={projectId} project={project} projectId={projectId} />
 ))}
