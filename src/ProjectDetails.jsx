@@ -25,7 +25,9 @@ function ProjectDetails() {
       </ul>
       <div className="project-links">
       <a href={project.url}>Открыть проект</a>
+      {project.githubUrl && (
       <a href={project.githubUrl}>Исходный код</a>
+      )}
       <Link to="/projects">← Вернуться к проектам</Link>
       </div>
     </main>
