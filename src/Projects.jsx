@@ -20,7 +20,9 @@ function Projects() {
       onChange={(event) => setSearch(event.target.value)} 
       />
       <div className="project-count">
-      <p>Всего проектов: {projectEntries.length}.</p> </div>
+      <p>Всего проектов: {projectEntries.length}.</p>
+      <p>Найдено проектов: {filteredProjects.length}.</p>
+      </div>
       {projectEntries.length === 0 && (
         <p>Пока проектов нет.</p>
       )}
