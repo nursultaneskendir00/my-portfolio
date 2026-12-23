@@ -201,3 +201,20 @@ main {
 .project-count {
   margin-bottom: 20px;
 }
+
+.project-search {
+  padding: 12px;
+  border: 1px solid #61413b;
+  border-radius: 8px;
+  background-color: #222428;
+  color: #f4eee3;
+  width: 100%;
+max-width: 500px;
+box-sizing: border-box;
+margin-bottom: 16px;
+}
+
+.project-search:focus {
+  outline: 2px solid #e47767;
+  outline-offset: 2px;
+}
