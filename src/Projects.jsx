@@ -19,6 +19,13 @@ function Projects() {
       value={search}
       onChange={(event) => setSearch(event.target.value)} 
       />
+      <button 
+      className="clear-for-button"
+      type="button"
+      disabled={search === ""}
+      onClick={() => setSearch("")}>
+        Очистить поле
+      </button>
       <div className="project-count">
       <p>Всего проектов: {projectEntries.length}.</p>
       <p>Найдено проектов: {filteredProjects.length}.</p>

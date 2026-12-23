@@ -218,3 +218,17 @@ margin-bottom: 16px;
   outline: 2px solid #e47767;
   outline-offset: 2px;
 }
+
+.clear-for-button {
+  padding: 12px 18px;
+  border: 1px solid #e47767;
+  border-radius: 8px;
+  color: #f4eee3;
+  background-color: #793b33;
+  cursor: pointer;
+}
+
+.clear-for-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
